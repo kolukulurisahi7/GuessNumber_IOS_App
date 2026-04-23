@@ -59,4 +59,6 @@ The app also includes a **New Game** button to restart the game with a new rando
 ## Purpose
 
 This project was created as a simple mobile development assignment to compare app development on **iOS** and **Android** platforms.
+<img width="1166" height="730" alt="Screenshot 2026-04-22 at 20 38 24" src="https://github.com/user-attachments/assets/35937d67-e514-4888-9e89-63f67fbb27a4" />
+<img width="2308" height="1632" alt="image" src="https://github.com/user-attachments/assets/1cdde2c0-06c8-4d16-80e7-13e15d099b25" />
 
